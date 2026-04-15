@@ -25,7 +25,7 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "vsmov/laravel-caching-model": "^1.0.0",
+        "vsmov/laravel-caching-model": "^9999999-dev",
         "vsmov/crud": "^1.0.0"
     },
     "require-dev": {
