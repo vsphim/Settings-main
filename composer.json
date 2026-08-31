@@ -1,5 +1,5 @@
 {
-    "name": "vsmov/settings",
+    "name": "vsmov2/settings",
     "description": "Application settings interface for Laravel 5 using Backpack CRUD.",
     "keywords": [
         "tabacitu",
@@ -25,11 +25,11 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "vsmov/laravel-caching-model": "^1.0.0",
-        "vsmov/crud": "^1.0.0"
+        "vsmov2/laravel-caching-model": "^1.0.0",
+        "vsmov2/crud": "^1.0.0"
     },
     "require-dev": {
-        "phpunit/phpunit" : "^9.0||^7.0",
+        "phpunit/phpunit": "^9.0||^7.0",
         "scrutinizer/ocular": "~1.1"
     },
     "autoload": {
